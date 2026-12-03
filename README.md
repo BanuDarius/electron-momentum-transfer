@@ -1,14 +1,3 @@
-<div align="center">
-
-## EMT: Electron Momentum Transfer
-
-[![Paper DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.cpc.2026.110445-blue.svg)](https://doi.org/10.1016/j.cpc.2026.110445)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Language: C](https://img.shields.io/badge/Language-C11-00599C.svg)](https://en.wikipedia.org/wiki/C11_(C_revision))
-[![Parallelization: OpenMP](https://img.shields.io/badge/Parallelization-OpenMP-green.svg)](https://www.openmp.org/)
-
-</div>
-
 ## Overview
 
 Electron Momentum Transfer is a simulation program created to map the validity domains of the relativistic ponderomotive approximation against the exact Lorentz force in multi-beam laser configurations.
